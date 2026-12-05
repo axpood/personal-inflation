@@ -1,0 +1,33 @@
+{
+  "description": "Link between each INSEE series (CPI, base 2025, all households, France, eCOICOPv2) and exactly one of the six app categories.",
+  "overallSeries": { "coicop": "00", "label": "All items", "indexId": "011814630", "weightId": "011814663" },
+  "categories": [
+    { "id": "food", "name": "Food and non-alcoholic drinks", "color": "#2F7D32" },
+    { "id": "housing", "name": "Rent, water and home maintenance", "color": "#6A4FB3" },
+    { "id": "energy", "name": "Home energy", "color": "#B35F12" },
+    { "id": "transport", "name": "Transport", "color": "#1F6FB2" },
+    { "id": "leisure", "name": "Restaurants and leisure", "color": "#C2417A" },
+    { "id": "other", "name": "Everything else", "color": "#5F6B7A" }
+  ],
+  "series": [
+    { "coicop": "01", "label": "Food and non-alcoholic beverages", "indexId": "011814667", "weightId": "011814672", "category": "food" },
+    { "coicop": "04.1", "label": "Actual rents for housing", "indexId": "011815633", "weightId": "011815638", "category": "housing" },
+    { "coicop": "04.3", "label": "Maintenance, repair and security of the dwelling", "indexId": "011815656", "weightId": "011815661", "category": "housing" },
+    { "coicop": "04.4", "label": "Water supply and miscellaneous housing services", "indexId": "011815721", "weightId": "011815726", "category": "housing" },
+    { "coicop": "04.5", "label": "Electricity, gas and other fuels", "indexId": "011815799", "weightId": "011815804", "category": "energy" },
+    { "coicop": "07", "label": "Transport (fuel included)", "indexId": "011816518", "weightId": "011816523", "category": "transport" },
+    { "coicop": "09", "label": "Recreation, sport and culture", "indexId": "011817099", "weightId": "011817104", "category": "leisure" },
+    { "coicop": "11", "label": "Restaurants and accommodation services", "indexId": "011817697", "weightId": "011817703", "category": "leisure" },
+    { "coicop": "02", "label": "Alcohol, tobacco and narcotics", "indexId": "011815332", "weightId": "011815337", "category": "other" },
+    { "coicop": "03", "label": "Clothing and footwear", "indexId": "011815448", "weightId": "011815454", "category": "other" },
+    { "coicop": "05", "label": "Furnishings, household equipment and routine household maintenance", "indexId": "011815894", "weightId": "011815899", "category": "other" },
+    { "coicop": "06", "label": "Health", "indexId": "011816281", "weightId": "011816286", "category": "other" },
+    { "coicop": "08", "label": "Information and communication", "indexId": "011816877", "weightId": "011816882", "category": "other" },
+    { "coicop": "10", "label": "Education services", "indexId": "011817585", "weightId": "011817590", "category": "other" },
+    { "coicop": "12", "label": "Insurance and financial services", "indexId": "011817810", "weightId": "011817816", "category": "other" },
+    { "coicop": "13", "label": "Personal care, social protection and miscellaneous", "indexId": "011817921", "weightId": "011817926", "category": "other" }
+  ],
+  "checks": {
+    "division04": { "indexId": "011815624", "weightId": "011815629", "mustEqualSumOf": ["04.1", "04.3", "04.4", "04.5"] }
+  }
+}

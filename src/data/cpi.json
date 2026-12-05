@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "source": "INSEE, Consumer price index (CPI), all households, France, not seasonally adjusted",
+    "base": "2025 = 100",
+    "nomenclature": "eCOICOP v2 (divisions and groups)",
+    "weightsYear": 2026,
+    "referenceMonth": "2026-10",
+    "baseMonth": "2025-10",
+    "quality": "DEF (final)",
+    "inseePreparedAt": "2026-12-05T21:25:33",
+    "rawFile": "data/raw/insee_bdm_extract_2026-12-05.tsv",
+    "rawSha256": "5a62aeb380e6db4b12e54cbf05d17ffd384232ec16b26523a92a697b5fc71802",
+    "downloadDate": "2026-12-05",
+    "generatedBy": "scripts/build-data.mjs"
+  },
+  "official": {
+    "rate": 0.03397961223266033,
+    "indexNow": 103.46,
+    "indexPrev": 100.06,
+    "indexId": "011814630"
+  },
+  "categories": [
+    {
+      "id": "food",
+      "name": "Food and non-alcoholic drinks",
+      "color": "#2F7D32",
+      "officialWeight": 13.38,
+      "rate": 0.013068635275339302,
+      "coicop": [
+        "01"
+      ]
+    },
+    {
+      "id": "housing",
+      "name": "Rent, water and home maintenance",
+      "color": "#6A4FB3",
+      "officialWeight": 11.02,
+      "rate": 0.018931775480629163,
+      "coicop": [
+        "04.1",
+        "04.3",
+        "04.4"
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Home energy",
+      "color": "#B35F12",
+      "officialWeight": 4.46,
+      "rate": 0.13532459615970738,
+      "coicop": [
+        "04.5"
+      ]
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "color": "#1F6FB2",
+      "officialWeight": 14.14,
+      "rate": 0.10757970723882093,
+      "coicop": [
+        "07"
+      ]
+    },
+    {
+      "id": "leisure",
+      "name": "Restaurants and leisure",
+      "color": "#C2417A",
+      "officialWeight": 17.24,
+      "rate": 0.023061462939745044,
+      "coicop": [
+        "09",
+        "11"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Everything else",
+      "color": "#5F6B7A",
+      "officialWeight": 39.76,
+      "rate": 0.012293095117649474,
+      "coicop": [
+        "02",
+        "03",
+        "05",
+        "06",
+        "08",
+        "10",
+        "12",
+        "13"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "coicop": "01",
+      "label": "Food and non-alcoholic beverages",
+      "category": "food",
+      "indexId": "011814667",
+      "weightId": "011814672",
+      "weight": 1338,
+      "indexNow": 101.55,
+      "indexPrev": 100.24,
+      "rate": 0.013068635275339302
+    },
+    {
+      "coicop": "04.1",
+      "label": "Actual rents for housing",
+      "category": "housing",
+      "indexId": "011815633",
+      "weightId": "011815638",
+      "weight": 672,
+      "indexNow": 101.89,
+      "indexPrev": 100.26,
+      "rate": 0.01625772990225416
+    },
+    {
+      "coicop": "04.3",
+      "label": "Maintenance, repair and security of the dwelling",
+      "category": "housing",
+      "indexId": "011815656",
+      "weightId": "011815661",
+      "weight": 242,
+      "indexNow": 102.86,
+      "indexPrev": 100.39,
+      "rate": 0.02460404422751261
+    },
+    {
+      "coicop": "04.4",
+      "label": "Water supply and miscellaneous housing services",
+      "category": "housing",
+      "indexId": "011815721",
+      "weightId": "011815726",
+      "weight": 188,
+      "indexNow": 103.62,
+      "indexPrev": 101.47,
+      "rate": 0.02118852862915155
+    },
+    {
+      "coicop": "04.5",
+      "label": "Electricity, gas and other fuels",
+      "category": "energy",
+      "indexId": "011815799",
+      "weightId": "011815804",
+      "weight": 446,
+      "indexNow": 111.75,
+      "indexPrev": 98.43,
+      "rate": 0.13532459615970738
+    },
+    {
+      "coicop": "07",
+      "label": "Transport (fuel included)",
+      "category": "transport",
+      "indexId": "011816518",
+      "weightId": "011816523",
+      "weight": 1414,
+      "indexNow": 110.47,
+      "indexPrev": 99.74,
+      "rate": 0.10757970723882093
+    },
+    {
+      "coicop": "09",
+      "label": "Recreation, sport and culture",
+      "category": "leisure",
+      "indexId": "011817099",
+      "weightId": "011817104",
+      "weight": 736,
+      "indexNow": 100.91,
+      "indexPrev": 99.74,
+      "rate": 0.011730499298175268
+    },
+    {
+      "coicop": "11",
+      "label": "Restaurants and accommodation services",
+      "category": "leisure",
+      "indexId": "011817697",
+      "weightId": "011817703",
+      "weight": 988,
+      "indexNow": 103.47,
+      "indexPrev": 100.31,
+      "rate": 0.03150234273751362
+    },
+    {
+      "coicop": "02",
+      "label": "Alcohol, tobacco and narcotics",
+      "category": "other",
+      "indexId": "011815332",
+      "weightId": "011815337",
+      "weight": 315,
+      "indexNow": 101.86,
+      "indexPrev": 99.94,
+      "rate": 0.01921152691614969
+    },
+    {
+      "coicop": "03",
+      "label": "Clothing and footwear",
+      "category": "other",
+      "indexId": "011815448",
+      "weightId": "011815454",
+      "weight": 322,
+      "indexNow": 101.69,
+      "indexPrev": 102.53,
+      "rate": -0.008192724080756886
+    },
+    {
+      "coicop": "05",
+      "label": "Furnishings, household equipment and routine household maintenance",
+      "category": "other",
+      "indexId": "011815894",
+      "weightId": "011815899",
+      "weight": 407,
+      "indexNow": 100.14,
+      "indexPrev": 100.11,
+      "rate": 0.00029967036260125646
+    },
+    {
+      "coicop": "06",
+      "label": "Health",
+      "category": "other",
+      "indexId": "011816281",
+      "weightId": "011816286",
+      "weight": 1237,
+      "indexNow": 99.26,
+      "indexPrev": 99.6,
+      "rate": -0.0034136546184737604
+    },
+    {
+      "coicop": "08",
+      "label": "Information and communication",
+      "category": "other",
+      "indexId": "011816877",
+      "weightId": "011816882",
+      "weight": 377,
+      "indexNow": 103.47,
+      "indexPrev": 101.36,
+      "rate": 0.02081689029202849
+    },
+    {
+      "coicop": "10",
+      "label": "Education services",
+      "category": "other",
+      "indexId": "011817585",
+      "weightId": "011817590",
+      "weight": 84,
+      "indexNow": 104.43,
+      "indexPrev": 101.02,
+      "rate": 0.03375569194218975
+    },
+    {
+      "coicop": "12",
+      "label": "Insurance and financial services",
+      "category": "other",
+      "indexId": "011817810",
+      "weightId": "011817816",
+      "weight": 385,
+      "indexNow": 103.21,
+      "indexPrev": 98.73,
+      "rate": 0.04537627873999783
+    },
+    {
+      "coicop": "13",
+      "label": "Personal care, social protection and miscellaneous",
+      "category": "other",
+      "indexId": "011817921",
+      "weightId": "011817926",
+      "weight": 849,
+      "indexNow": 102.85,
+      "indexPrev": 100.32,
+      "rate": 0.025219298245614086
+    }
+  ],
+  "consistency": {
+    "rebuiltFromSeries": 0.03394564347968743,
+    "gapPoints": -0.0033968752972894645,
+    "alternativeRebuilt": 0.0338051977708278,
+    "alternativeGapPoints": -0.01744144618325283
+  }
+}
